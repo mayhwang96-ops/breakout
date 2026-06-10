@@ -1,0 +1,14 @@
+{
+  "name": "벽돌깨기",
+  "short_name": "벽돌깨기",
+  "description": "마우스로 패들을 조종해 벽돌을 깨는 게임",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a14",
+  "theme_color": "#9B5DE5",
+  "orientation": "landscape-primary",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
